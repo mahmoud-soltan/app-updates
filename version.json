@@ -2,12 +2,12 @@
   "schema": 1,
   "games": {
     "mg1": {
-      "latest_version": "2.5",
-      "pack_url": "pack25.json",
-      "pack_sha256": "dc8b899c22f90094dd206b892977ccf185e0ba98c971194de4682ee15127bbdf",
-      "pack_size": 708218,
+      "latest_version": "2.6",
+      "pack_url": "pack26.json",
+      "pack_sha256": "1e5c16d5bddd77536001c1ef62c47814a00faea864c0bcc393ba474c564088dd",
+      "pack_size": 705836,
       "notes": [
-        "أصوات تحذير الوحوش بقت بصيغة المذكر (احذر)"
+        "تحسينات بسيطة وتنظيف داخلي"
       ]
     }
   }
